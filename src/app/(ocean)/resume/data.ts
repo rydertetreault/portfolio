@@ -111,7 +111,7 @@ export const projects: {
     link: "App Store",
     href: "https://apps.apple.com/us/app/snapshift-schedule-scanner/id6769178607",
     bullets: [
-      "iOS app, published to the App Store, that turns a photo of a work schedule into a calendar using on-device OCR; all data stored locally with no accounts, cloud sync, or backend.",
+      "iOS app on the App Store (React Native / Expo) that turns schedule photos, pasted text, and plain-language requests into calendar events using Claude through a serverless Node backend on Vercel; local-first with no accounts, consent-gated AI, and short-link schedule sharing.",
     ],
   },
   {
