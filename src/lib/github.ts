@@ -43,7 +43,7 @@ const repoOverrides: Record<string, Partial<GitHubRepo>> = {
     description:
       "An iOS app that turns a photo of your work schedule into a calendar using on-device OCR. All data stays on your device.",
     longDescription:
-      "SnapShift is an iOS app I designed, built, and shipped to the App Store. Take or upload a photo of your work schedule and it extracts your shifts using on-device OCR, then drops them straight into a clean calendar view.\n\nNo accounts, no cloud sync, no analytics. Every event is stored locally on your device. The app is built around the idea that something as personal as your weekly schedule shouldn't require signing up for anything or handing your data to a server.",
+      "SnapShift is an iOS app I designed, built, and shipped to the App Store. Take or upload a photo of your work schedule and it reads your shifts with AI, then drops them straight into a clean calendar view.\n\nNo accounts, no cloud sync, no analytics. Every event is stored locally on your device. The app is built around the idea that something as personal as your weekly schedule shouldn't require signing up for anything, and AI reading only happens with your permission.",
     topics: ["ios", "swift", "ocr", "schedule", "mobile"],
     homepage: null,
     appStore:

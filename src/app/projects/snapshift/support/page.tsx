@@ -16,10 +16,10 @@ type Faq = {
 
 const faqs: Faq[] = [
   {
-    question: "The OCR didn't pick up all my shifts. What should I do?",
+    question: "SnapShift didn't pick up all my shifts. What should I do?",
     answer: (
       <>
-        OCR works best with clear, well-lit photos taken straight-on. Try
+        Reading works best with clear, well-lit photos taken straight-on. Try
         retaking the photo with better lighting, less glare, and the schedule
         filling most of the frame. Screenshots usually work better than photos
         when possible.
@@ -33,7 +33,9 @@ const faqs: Faq[] = [
         All your events are stored on your device. SnapShift does not have an
         account system, does not sync to the cloud, and does not back up your
         data anywhere. If you delete the app or reset your device, your data
-        goes with it.
+        goes with it. Photos, text and requests you send to the AI features are
+        processed to answer you and aren&apos;t kept. See the privacy policy for
+        details.
       </>
     ),
   },
@@ -42,9 +44,10 @@ const faqs: Faq[] = [
     answer: (
       <>
         Mostly yes. Viewing, creating, editing, and deleting events all work
-        offline. The only feature that needs an internet connection is the OCR
-        step. Your schedule image is sent to an OCR service to extract text,
-        then the result comes back to your device.
+        offline. Reading a schedule, requests like &quot;I&apos;m off
+        Friday&quot;, sharing your week and sending feedback need an internet
+        connection. AI features ask for your permission before anything is
+        sent.
       </>
     ),
   },

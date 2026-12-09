@@ -69,7 +69,7 @@ export default function SnapShiftPrivacyPolicy() {
           </h1>
 
           <p className="text-text-muted text-sm">
-            Effective Date: May 18, 2026
+            Effective Date: December 9, 2026
           </p>
         </FadeIn>
 
@@ -82,174 +82,126 @@ export default function SnapShiftPrivacyPolicy() {
               INTRODUCTION
             </h2>
             <div className="h-px w-full bg-border-theme" />
-            <p className="text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              SnapShift is a personal schedule management app that lets you
-              upload screenshots of work schedules and automatically extracts
-              shift information into a unified calendar view. This Privacy Policy
-              explains what information the app handles and how.
-            </p>
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>SnapShift is a personal schedule app. You can snap or upload a photo of a work schedule, paste or type text, or ask for changes in plain language, and SnapShift turns it into events on your calendar. This policy explains what information the app handles, where it goes, and why.</p>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.075} className="space-y-4">
+            <h2 className="text-sm text-text-faint tracking-[0.35em]">
+              THE SHORT VERSION
+            </h2>
+            <div className="h-px w-full bg-border-theme" />
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>SnapShift has no accounts, no ads, no analytics, and no tracking. We don’t sell or rent your information. Your schedule lives on your phone. It only leaves your phone when you use a feature that needs it: AI reading and requests, sharing your week, or sending feedback. Each of those is described below.</p>
+            </div>
           </FadeIn>
 
           <FadeIn delay={0.1} className="space-y-4">
-            <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              INFORMATION WE DO NOT COLLECT
-            </h2>
-            <div className="h-px w-full bg-border-theme" />
-            <p className="text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              SnapShift does not collect, store, or transmit any personal
-              information about you, your identity, your location, your
-              contacts, or your device. The app does not include analytics,
-              advertising, or user tracking of any kind. We do not operate any
-              database that retains your schedule data.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.15} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               INFORMATION STORED ON YOUR DEVICE
             </h2>
             <div className="h-px w-full bg-border-theme" />
             <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>
-                All schedule events you create or import (including shift
-                times, event titles, and categories) are stored exclusively on
-                your device in local app storage. This data does not leave your
-                device, is not synced to any server we control, and is not
-                accessible to us or any other party.
-              </p>
-              <p>
-                If you grant SnapShift access to your iPhone Calendar, events
-                read from your selected calendars are likewise stored only on
-                your device. They are never transmitted off the device.
-              </p>
-              <p>
-                When you delete the app, all stored schedule data is deleted
-                with it.
-              </p>
+              <p>Your events, jobs, categories, colors and settings are stored in local app storage on your device. We don’t operate a database of user schedules. Deleting the app deletes this data.</p>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.125} className="space-y-4">
+            <h2 className="text-sm text-text-faint tracking-[0.35em]">
+              AI FEATURES
+            </h2>
+            <div className="h-px w-full bg-border-theme" />
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>Reading a schedule photo or screenshot, reading text you paste or type, and requests like “I’m off Friday” use AI. Before the first AI request, SnapShift asks for your permission. If you choose “Not now”, nothing is sent, and you can still add events yourself. You can turn AI features off at any time in Settings.</p>
+              <p>When you use an AI feature, SnapShift sends what you provided (the photo or text), the names of your jobs (so shifts can be matched to them), and, for requests that change your schedule, the SnapShift events the request may affect. Events read from your iPhone Calendar or Canvas are never included.</p>
+              <p>This content goes to SnapShift’s server, which forwards it to OpenRouter, which routes it to Anthropic’s Claude model to produce the result. SnapShift’s server does not keep the photo, the text, or the result after the response is returned, and it is never used for advertising. OpenRouter and Anthropic process requests under their own privacy policies and terms.</p>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.15} className="space-y-4">
+            <h2 className="text-sm text-text-faint tracking-[0.35em]">
+              SHARING YOUR WEEK
+            </h2>
+            <div className="h-px w-full bg-border-theme" />
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>If you share your schedule, SnapShift creates a link. To keep the link short, a copy of what you chose to share (your display name, your shifts and their labels, and busy times for other events without their titles) is stored on SnapShift’s server and deleted automatically after 30 days. Anyone with the link can view it. Schedules others share with you are stored on your device.</p>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.175} className="space-y-4">
+            <h2 className="text-sm text-text-faint tracking-[0.35em]">
+              FEEDBACK
+            </h2>
+            <div className="h-px w-full bg-border-theme" />
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>If you send feedback from the app, your message, the email address you provide (optional), and basic app details (app version, platform and OS version) are emailed to the developer using Resend. Feedback is kept only as long as needed to respond to it.</p>
             </div>
           </FadeIn>
 
           <FadeIn delay={0.2} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              THIRD-PARTY SERVICES
+              TECHNICAL DATA
             </h2>
             <div className="h-px w-full bg-border-theme" />
             <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>
-                SnapShift uses three third-party services to provide its core
-                features:
-              </p>
-              <p>
-                <span className="font-semibold">
-                  OCR.space (text recognition).
-                </span>{" "}
-                When you upload or take a photo of a schedule, the image is
-                first sent to OCR.space&apos;s servers so their optical
-                character recognition system can extract the text from it. The
-                image and extracted text are processed by OCR.space according to
-                their own privacy policy, available at{" "}
-                <a
-                  href="https://ocr.space"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-accent hover:text-accent-hover transition-colors"
-                >
-                  ocr.space
-                </a>
-                . SnapShift does not retain or share copies of these images on
-                any server we control.
-              </p>
-              <p>
-                <span className="font-semibold">
-                  Google Gemini API (AI-assisted reading).
-                </span>{" "}
-                If our local parser cannot recognize a schedule&apos;s format,
-                the image is forwarded to Google&apos;s Gemini API for reading.
-                We send only the image and a short prompt. The image is not
-                retained by SnapShift after the response is returned.
-                Google&apos;s data handling for Gemini API requests is governed
-                by their published policies.
-              </p>
-              <p>
-                <span className="font-semibold">
-                  Resend (optional screenshot reports).
-                </span>{" "}
-                When parsing fails entirely, you can tap &quot;Send screenshot
-                to improve&quot; to email the image to the developer for review.
-                We use Resend to deliver these emails. Reports are retained only
-                as long as needed for triage, then deleted.
-              </p>
-              <p>
-                By using these features, you consent to the corresponding image
-                transmissions for the purpose of text extraction.
-              </p>
+              <p>To keep free AI usage fair, SnapShift’s server counts requests per app install and per IP address. The app sends a random identifier created when SnapShift is installed. It isn’t linked to your identity and isn’t used to track you. These counters are short-lived.</p>
+              <p>SnapShift may send crash reports through Sentry so bugs can be fixed. Crash reports include technical details such as the error, device model, OS and app version, and are configured not to include personal information.</p>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={0.225} className="space-y-4">
+            <h2 className="text-sm text-text-faint tracking-[0.35em]">
+              PHOTOS AND THE CAMERA
+            </h2>
+            <div className="h-px w-full bg-border-theme" />
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>If you allow camera access or pick a photo, SnapShift uses only the photo you take or choose, to read the schedule in it. The app doesn’t browse or upload other photos, and it doesn’t save photos to your library.</p>
             </div>
           </FadeIn>
 
           <FadeIn delay={0.25} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              HOW THE APP USES PHOTOS AND THE CAMERA
+              IPHONE CALENDAR AND CANVAS
             </h2>
             <div className="h-px w-full bg-border-theme" />
-            <p className="text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              If you grant SnapShift permission to use your camera or photo
-              library, it uses that access exclusively to let you select or
-              capture schedule screenshots for upload. The app does not browse,
-              read, or transmit any other photos from your library, and it does
-              not save photos back to your library.
-            </p>
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>If you give SnapShift access to your iPhone Calendar, it reads events from the calendars you select. These events stay on your device and are never sent anywhere, including to AI features. If you turn on saving to iPhone Calendar, SnapShift writes your events to a calendar named “SnapShift”, which you can delete at any time in the Calendar app. You can revoke access in iPhone Settings.</p>
+              <p>If you connect Canvas, your Canvas calendar feed link is stored on your device, and the app downloads the feed directly from your school’s Canvas server.</p>
+            </div>
           </FadeIn>
 
           <FadeIn delay={0.275} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              IPHONE CALENDAR ACCESS
+              SERVICE PROVIDERS
             </h2>
             <div className="h-px w-full bg-border-theme" />
             <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>
-                If you grant SnapShift access to your iPhone Calendar in
-                Settings, the app reads events from the calendars you select.
-                These events stay on your device and are never sent anywhere.
-              </p>
-              <p>
-                If you also enable &quot;Save SnapShift events to iPhone
-                Calendar,&quot; SnapShift creates a dedicated calendar named
-                &quot;SnapShift&quot; in the iPhone Calendar app and writes
-                shifts and events there. You can delete that calendar at any
-                time from the iPhone Calendar app to remove all SnapShift
-                entries, or revoke calendar access entirely from iPhone Settings
-                under SnapShift.
-              </p>
+              <p>SnapShift relies on these providers, only for the purposes above: Vercel (hosts SnapShift’s server), OpenRouter and Anthropic (AI processing), Upstash (stores shared-schedule links and usage counters), Resend (delivers feedback emails), and Sentry (crash reports).</p>
             </div>
           </FadeIn>
 
           <FadeIn delay={0.3} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              CHILDREN&apos;S PRIVACY
+              CHILDREN’S PRIVACY
             </h2>
             <div className="h-px w-full bg-border-theme" />
-            <p className="text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              SnapShift is not directed to children under the age of 13, and we
-              do not knowingly collect any information from children under 13. If
-              you believe a child has provided information through the app,
-              please contact us so we can address it.
-            </p>
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>SnapShift is not directed to children under 13, and we don’t knowingly collect information from children under 13. If you believe a child has provided information through the app, contact us so we can address it.</p>
+            </div>
           </FadeIn>
 
-          <FadeIn delay={0.35} className="space-y-4">
+          <FadeIn delay={0.325} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               CHANGES TO THIS POLICY
             </h2>
             <div className="h-px w-full bg-border-theme" />
-            <p className="text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              We may update this Privacy Policy from time to time. Any changes
-              will be posted at this URL with an updated effective date at the
-              top of this document. Continued use of the app after a change
-              constitutes acceptance of the updated policy.
-            </p>
+            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p>We may update this policy from time to time. Changes will be posted at this URL with a new effective date at the top.</p>
+            </div>
           </FadeIn>
 
-          <FadeIn delay={0.4} className="space-y-4">
+          <FadeIn delay={0.35} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               CONTACT
             </h2>
