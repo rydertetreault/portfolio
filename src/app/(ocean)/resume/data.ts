@@ -111,7 +111,7 @@ export const projects: {
     link: "App Store",
     href: "https://apps.apple.com/us/app/snapshift-schedule-scanner/id6769178607",
     bullets: [
-      "iOS app on the App Store (React Native / Expo) that turns schedule photos, pasted text, and plain-language requests into calendar events using Claude through a serverless Node backend on Vercel; local-first with no accounts, consent-gated AI, and short-link schedule sharing.",
+      "iOS app on the App Store (React Native / Expo) that turns schedule photos, pasted text, and plain-language requests into calendar events using Claude through a serverless Node backend on Vercel; local-first with no accounts and consent-gated AI.",
     ],
   },
   {

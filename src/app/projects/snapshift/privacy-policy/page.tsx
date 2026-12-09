@@ -93,7 +93,7 @@ export default function SnapShiftPrivacyPolicy() {
             </h2>
             <div className="h-px w-full bg-border-theme" />
             <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>SnapShift has no accounts, no ads, no analytics, and no tracking. We don’t sell or rent your information. Your schedule lives on your phone. It only leaves your phone when you use a feature that needs it: AI reading and requests, sharing your week, or sending feedback. Each of those is described below.</p>
+              <p>SnapShift has no accounts, no ads, no analytics, and no tracking. We don’t sell or rent your information. Your schedule lives on your phone. It only leaves your phone when you use a feature that needs it: AI reading and requests, or sending feedback. Each of those is described below.</p>
             </div>
           </FadeIn>
 
@@ -121,16 +121,6 @@ export default function SnapShiftPrivacyPolicy() {
 
           <FadeIn delay={0.15} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
-              SHARING YOUR WEEK
-            </h2>
-            <div className="h-px w-full bg-border-theme" />
-            <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>If you share your schedule, SnapShift creates a link. To keep the link short, a copy of what you chose to share (your display name, your shifts and their labels, and busy times for other events without their titles) is stored on SnapShift’s server and deleted automatically after 30 days. Anyone with the link can view it. Schedules others share with you are stored on your device.</p>
-            </div>
-          </FadeIn>
-
-          <FadeIn delay={0.175} className="space-y-4">
-            <h2 className="text-sm text-text-faint tracking-[0.35em]">
               FEEDBACK
             </h2>
             <div className="h-px w-full bg-border-theme" />
@@ -139,7 +129,7 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.2} className="space-y-4">
+          <FadeIn delay={0.175} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               TECHNICAL DATA
             </h2>
@@ -150,7 +140,7 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.225} className="space-y-4">
+          <FadeIn delay={0.2} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               PHOTOS AND THE CAMERA
             </h2>
@@ -160,7 +150,7 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.25} className="space-y-4">
+          <FadeIn delay={0.225} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               IPHONE CALENDAR AND CANVAS
             </h2>
@@ -171,17 +161,17 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.275} className="space-y-4">
+          <FadeIn delay={0.25} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               SERVICE PROVIDERS
             </h2>
             <div className="h-px w-full bg-border-theme" />
             <div className="space-y-4 text-foreground text-base sm:text-lg leading-relaxed max-w-2xl">
-              <p>SnapShift relies on these providers, only for the purposes above: Vercel (hosts SnapShift’s server), OpenRouter and Anthropic (AI processing), Upstash (stores shared-schedule links and usage counters), Resend (delivers feedback emails), and Sentry (crash reports).</p>
+              <p>SnapShift relies on these providers, only for the purposes above: Vercel (hosts SnapShift’s server), OpenRouter and Anthropic (AI processing), Upstash (stores usage counters), Resend (delivers feedback emails), and Sentry (crash reports).</p>
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.3} className="space-y-4">
+          <FadeIn delay={0.275} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               CHILDREN’S PRIVACY
             </h2>
@@ -191,7 +181,7 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.325} className="space-y-4">
+          <FadeIn delay={0.3} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               CHANGES TO THIS POLICY
             </h2>
@@ -201,7 +191,7 @@ export default function SnapShiftPrivacyPolicy() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.35} className="space-y-4">
+          <FadeIn delay={0.325} className="space-y-4">
             <h2 className="text-sm text-text-faint tracking-[0.35em]">
               CONTACT
             </h2>
